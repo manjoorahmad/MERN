@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    
+    <h1>Student Admission form</h1>
+    <form>
+
+        <lable for="">Student Name</lable>
+        <input type="text" required minlength="5">
+
+        <br> <br>
+
+        <lable for="email">Email Address</lable>
+        <input type="email">
+
+        <br><br>
+
+        <label for="">Date of Birth</label>
+        <input type="date">
+
+        <br><br>
+
+        <label for="">Select Course</label>
+        <select name="" id="">
+            <option>Mern Stack Development</option>
+            <option >Data science</option>
+            <option >IOT</option>
+            <option >Robotics</option>
+
+            <br><br>
+
+            <label for="">Select College</label>
+            <input type="text" list="college">
+
+            <datalist id="colleges">
+                <option>BBDU</option>
+                <option>SRMU</option>
+                <option>RLMU</option>
+                <option>KMCLU</option>
+            </datalist>
+
+            <br><br>
+
+            <label for="">Select Gender</label>
+            <input type="radio" name="gender" value="male"> Male
+            <input type="radio" name="gender" value="female"> Female
+
+            <br><br>
+
+            <input type="checkbox">
+            <span>I Accept Terms & Conditions</span>
+
+            <br><br>
+
+            <details>
+                <summary>View Terms & Conditions</summary>
+                <p>Lorem ipsum dolor sit amet consectetur adipisicing elit.
+                     Fugiat veritatis, odit nulla enim dicta iure?</p>
+            </details>
+
+        <button>Submit</button>
+
+    </form>
+    
+
+</body>
+</html>
