@@ -6,4 +6,4 @@ for (let i = 0; i < nums.length; i++) {
 
 for( let n of nums ){
     console.log(n);
-}
+};  

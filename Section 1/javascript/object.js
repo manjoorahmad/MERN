@@ -72,4 +72,5 @@ const blackphones = smartphoneList.filter(phone => {
     return phone.colors.includes( 'black' );
 });
 
-console.log(blackphones);
+console.log(blackphones);  
+   
